@@ -49,22 +49,22 @@ const nathan = {
 
 <div align="center">
 
-<sub><b>LANGUAGES</b></sub><br/>
+<img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/label-languages.svg" height="40" alt="LANGUAGES" /><br/>
 <img src="https://skillicons.dev/icons?i=js,php,py,go,rust,html,css,c,java,dart&perline=10&theme=dark" alt="Languages" />
 
 <br/><br/>
 
-<sub><b>FRAMEWORKS</b></sub><br/>
+<img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/label-frameworks.svg" height="40" alt="FRAMEWORKS" /><br/>
 <img src="https://skillicons.dev/icons?i=laravel,spring,flutter&perline=10&theme=dark" alt="Frameworks" />
 
 <br/><br/>
 
-<sub><b>DATABASE</b></sub><br/>
+<img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/label-database.svg" height="40" alt="DATABASE" /><br/>
 <img src="https://skillicons.dev/icons?i=mysql&perline=10&theme=dark" alt="Database" />
 
 <br/><br/>
 
-<sub><b>TOOLS</b></sub><br/>
+<img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/label-tools.svg" height="40" alt="TOOLS" /><br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=10&theme=dark" alt="Tools" />
 
 </div>
@@ -123,7 +123,7 @@ const nathan = {
 
 <a href="https://nathanaelsianipar.github.io/NathanaelSianipar/game/"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/card-play.svg" width="320" alt="Play Code Runner" /></a>
 
-<sub>Tekan <b>Spasi</b> atau tap layar untuk melompati bug. Bisa kamu pecahkan rekornya? 🐛</sub>
+<img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/hint-game.svg" width="700" alt="Spasi atau tap untuk lompat" />
 
 </div>
 
@@ -148,5 +148,8 @@ const nathan = {
 
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1020,50:bb9af7,100:0b1020&height=2" width="100%" alt="" />
 
-  
-</a> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b26,50:bb9af7,100:1a1b26&height=2" width="100%" alt="" /> <br/> <p align="center"> <img src="https://media1.tenor.com/m/m3r_8NhxM9MAAAAd/cat-clapping-ai-cat-clapping.gif" width="200" alt="Cat clapping" /> <br> <sub><i>Terima kasih sudah mampir ke profil saya! 👏</i></sub> </p> </div> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d59a1,45:24283b,100:0b1020&height=120&section=footer" width="100%" alt="Footer" />
+  <br/>
+  <img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/thanks.svg" width="560" alt="Terima kasih sudah mampir" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d59a1,45:24283b,100:0b1020&height=120&section=footer" width="100%" alt="Footer" />

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="40" viewBox="0 0 220 40">
+<defs><filter id="g"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="2" y="6" width="216" height="28" rx="14" fill="#0b1426" stroke="#9ece6a" stroke-opacity="0.7" stroke-width="1.5"/>
+<circle cx="22" cy="20" r="3" fill="#9ece6a" filter="url(#g)"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="198" cy="20" r="3" fill="#9ece6a" filter="url(#g)"><animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/></circle>
+<text x="110" y="25" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-weight="700" font-size="13" letter-spacing="4" fill="#9ece6a">DATABASE</text>
+</svg>
