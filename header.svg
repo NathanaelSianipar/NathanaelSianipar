@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="0.6" stop-color="#151a30"/><stop offset="1" stop-color="#1f2a5a"/></linearGradient>
+<linearGradient id="tx" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7aa2f7"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#bb9af7"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7aa2f7" stroke-opacity="0.08"/></pattern>
+<radialGradient id="g1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#bb9af7" stop-opacity="0.35"/><stop offset="1" stop-color="#bb9af7" stop-opacity="0"/></radialGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="c"><rect width="1000" height="280" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1000" height="280" fill="url(#bg)"/>
+<rect width="1000" height="280" fill="url(#grid)"/>
+<circle cx="140" cy="60" r="220" fill="url(#g1)"><animate attributeName="cx" values="140;200;140" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="880" cy="230" r="240" fill="url(#g2)"><animate attributeName="cx" values="880;800;880" dur="11s" repeatCount="indefinite"/></circle>
+<rect x="0" y="0" width="1000" height="2" fill="#22d3ee" opacity="0.5"><animate attributeName="y" values="0;280;0" dur="7s" repeatCount="indefinite"/></rect>
+<text x="500" y="52" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" letter-spacing="6" fill="#565f89">&lt; PORTFOLIO / README.md /&gt;</text>
+<text x="500" y="135" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-weight="800" font-size="52" letter-spacing="2" fill="url(#tx)" filter="url(#glow)">NATHANAEL SEPTIAN SIANIPAR</text>
+<text x="500" y="178" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="16" letter-spacing="7" fill="#7aa2f7">FULLSTACK DEVELOPER · INFORMATICS STUDENT</text>
+<rect x="400" y="200" width="200" height="2" rx="1" fill="url(#tx)" opacity="0.8"/>
+<text x="500" y="238" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="15" fill="#c0caf5">$ laravel · javascript · python · dart<tspan fill="#22d3ee">_<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+</g>
+<rect x="1" y="1" width="998" height="278" rx="18" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.5"/>
+</svg>
