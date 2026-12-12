@@ -24,12 +24,7 @@
 
 <div align="center"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/about.svg" width="100%" alt="About Me" /></div>
 
-<div align="center">
-
-Berfokus pada pengembangan perangkat lunak yang **andal** dan **terstruktur**.
-Saya membangun sistem yang mudah dipelihara, efisien, dan menerapkan prinsip *clean code* di setiap solusi teknis.
-
-</div>
+<div align="center"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/about-card.svg" width="100%" alt="Tentang saya" /></div>
 
 ```js
 const nathan = {
@@ -117,7 +112,7 @@ const nathan = {
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/output/github-snake-dark.svg?v=2" width="100%" alt="Snake memakan grafik kontribusi" />
+<img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/output/github-snake-dark.svg" width="100%" alt="Snake memakan grafik kontribusi" />
 
 <br/><br/>
 
@@ -140,15 +135,9 @@ const nathan = {
 
   <br/><br/>
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1020,50:22d3ee,100:0b1020&height=2" width="100%" alt="" />
+    <img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/quote.svg" width="100%" alt="Quote" />
 
-  <a href="https://github.com/NathanaelSianipar">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=4500&pause=1800&color=C0CAF5&center=true&vCenter=true&width=820&height=70&lines=%E2%80%9CKode+yang+baik+bukan+yang+paling+rumit%2C+tapi+yang+paling+mudah+dipahami.%E2%80%9D;%E2%80%9CMulai+dari+yang+kecil%2C+konsisten+setiap+hari%2C+lalu+biarkan+waktu+yang+membuktikan.%E2%80%9D;%E2%80%9CSetiap+bug+adalah+guru+yang+menyamar%3A+hadapi+dengan+sabar%2C+dan+kamu+akan+naik+level.%E2%80%9D;%E2%80%9CTidak+perlu+menunggu+siap+untuk+memulai.+Mulailah%2C+lalu+siapkan+dirimu+di+perjalanan.%E2%80%9D" alt="Quote" />
-  </a>
-
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1020,50:bb9af7,100:0b1020&height=2" width="100%" alt="" />
-
-  <br/>
+    <br/>
   <img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/thanks.svg" width="560" alt="Terima kasih sudah mampir" />
 </div>
 
