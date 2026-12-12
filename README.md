@@ -143,6 +143,7 @@ const nathan = {
 <br/>
 
 <img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/thanks.svg" width="560" alt="Terima kasih sudah mampir" />
+
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d59a1,45:24283b,100:0b1020&height=120&section=footer" width="100%" alt="Footer" />
