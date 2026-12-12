@@ -117,7 +117,7 @@ const nathan = {
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/output/github-snake-dark.svg" width="100%" alt="Snake memakan grafik kontribusi" />
+<img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/output/github-snake-dark.svg?v=2" width="100%" alt="Snake memakan grafik kontribusi" />
 
 <br/><br/>
 
