@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="96" viewBox="0 0 1000 96">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70">
 <defs><filter id="g"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#bb9af7" stop-opacity="0"/><stop offset="1" stop-color="#bb9af7"/></linearGradient>
 <linearGradient id="r" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#bb9af7"/><stop offset="1" stop-color="#bb9af7" stop-opacity="0"/></linearGradient></defs>
 <text x="500" y="46" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-weight="700" font-size="30" letter-spacing="8" fill="#bb9af7" filter="url(#g)">P R O J E C T S</text>
-<text x="500" y="72" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="12" letter-spacing="4" fill="#7aa2f7">// SELECTED WORK</text>
-<rect x="40" y="38" width="260" height="2" fill="url(#l)"/><rect x="700" y="38" width="260" height="2" fill="url(#r)"/>
+<rect x="30" y="34" width="230" height="2" fill="url(#l)"/><rect x="740" y="34" width="230" height="2" fill="url(#r)"/>
 </svg>
