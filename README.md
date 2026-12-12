@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Nathanael Septian Sianipar" />
+<img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/header.svg" width="100%" alt="Nathanael Septian Sianipar" />
 
 <a href="https://github.com/NathanaelSianipar">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1100&color=7AA2F7&center=true&vCenter=true&width=640&height=45&lines=Halo%2C+saya+Nathan+%F0%9F%91%8B;Membangun+aplikasi+web+yang+rapi+%26+mudah+dipelihara;Laravel+%C2%B7+JavaScript+%C2%B7+Python+%C2%B7+Dart+%C2%B7+HTML;Terbuka+untuk+kolaborasi%2C+magang+%26+belajar" alt="Typing SVG" />
@@ -22,7 +22,7 @@
 
 <br/>
 
-<div align="center"><img src="./assets/about.svg" width="100%" alt="About Me" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/about.svg" width="100%" alt="About Me" /></div>
 
 <div align="center">
 
@@ -45,7 +45,7 @@ const nathan = {
 
 <br/>
 
-<div align="center"><img src="./assets/stack.svg" width="100%" alt="Tech Stack" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/stack.svg" width="100%" alt="Tech Stack" /></div>
 
 <div align="center">
 
@@ -71,7 +71,7 @@ const nathan = {
 
 <br/>
 
-<div align="center"><img src="./assets/stats.svg" width="100%" alt="GitHub Stats" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/stats.svg" width="100%" alt="GitHub Stats" /></div>
 
 <div align="center">
 
@@ -87,7 +87,7 @@ const nathan = {
 <br/>
 
 <div align="center">
-  <img src="./assets/projects.svg" width="100%" alt="Projects" />
+  <img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/projects.svg" width="100%" alt="Projects" />
   <a href="https://github.com/NathanaelSianipar?tab=repositories">
     <img src="https://img.shields.io/badge/Lihat_Semua_Repositori-22d3ee?style=for-the-badge&logo=github&logoColor=0b1020" alt="Repositories" />
   </a>
@@ -109,14 +109,34 @@ const nathan = {
 
 <br/>
 
-<div align="center">
-  <img src="./assets/connect.svg" width="100%" alt="Connect" />
+<div align="center"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/game.svg" width="100%" alt="Game Zone" /></div>
 
-  <a href="https://github.com/NathanaelSianipar"><img src="./assets/card-github.svg" width="320" alt="GitHub" /></a>
-  <a href="mailto:natanaelseptians@gmail.com"><img src="./assets/card-email.svg" width="320" alt="Email" /></a>
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/arcade.svg" width="100%" alt="Arcade" />
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/output/github-snake-dark.svg" width="100%" alt="Snake memakan grafik kontribusi" />
+
+<br/><br/>
+
+<a href="https://nathanaelsianipar.github.io/NathanaelSianipar/game/"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/card-play.svg" width="320" alt="Play Code Runner" /></a>
+
+<sub>Tekan <b>Spasi</b> atau tap layar untuk melompati bug. Bisa kamu pecahkan rekornya? 🐛</sub>
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/connect.svg" width="100%" alt="Connect" />
+
+  <a href="https://github.com/NathanaelSianipar"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/card-github.svg" width="320" alt="GitHub" /></a>
+  <a href="mailto:natanaelseptians@gmail.com"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/card-email.svg" width="320" alt="Email" /></a>
   <br/>
-  <a href="https://www.linkedin.com/in/nathanael-sianipar-345759342/"><img src="./assets/card-linkedin.svg" width="320" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/natanael_septiaan/"><img src="./assets/card-instagram.svg" width="320" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/nathanael-sianipar-345759342/"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/card-linkedin.svg" width="320" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/natanael_septiaan/"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/card-instagram.svg" width="320" alt="Instagram" /></a>
 
   <br/><br/>
 

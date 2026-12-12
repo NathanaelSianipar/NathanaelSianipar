@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Code Runner — Nathanael Sianipar</title>
+<style>
+:root{color-scheme:dark}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#0b1020;color:#c0caf5;font-family:Consolas,'Courier New',monospace}
+h1{margin:0;font-size:1.1rem;letter-spacing:.45em;color:#22d3ee;text-shadow:0 0 12px #22d3ee}
+canvas{width:min(94vw,800px);border:2px solid #22d3ee;border-radius:14px;box-shadow:0 0 28px #22d3ee55;background:#0b1020;touch-action:manipulation}
+p{margin:0;color:#7aa2f7;font-size:.8rem;letter-spacing:.1em;text-align:center}
+a{color:#9ece6a}
+</style>
+</head>
+<body>
+<h1>CODE RUNNER</h1>
+<canvas id="c" width="800" height="240"></canvas>
+<p>SPASI / ↑ / TAP = lompat &nbsp;·&nbsp; hindari bug &nbsp;·&nbsp; <a href="https://github.com/NathanaelSianipar">kembali ke profil</a></p>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d');
+const W=800,H=240,G=190;
+let best=0;try{best=+localStorage.getItem('cr_best')||0}catch(e){}
+let p,obs,speed,score,state,next,t=0;
+function reset(){p={x:70,y:G-34,w:34,h:34,vy:0,on:true};obs=[];speed=5;score=0;next=300;state='run';}
+reset();state='ready';
+function jump(){
+  if(state==='ready'){state='run';return}
+  if(state==='over'){reset();return}
+  if(p.on){p.vy=-13.5;p.on=false}
+}
+addEventListener('keydown',e=>{if(e.code==='Space'||e.code==='ArrowUp'){e.preventDefault();jump()}});
+c.addEventListener('pointerdown',jump);
+
+function update(){
+  t++;
+  if(state!=='run')return;
+  speed=Math.min(10,5+score/400);
+  score+=speed*0.1;
+  p.vy+=0.75;p.y+=p.vy;
+  if(p.y>=G-p.h){p.y=G-p.h;p.vy=0;p.on=true}
+  next-=speed;
+  if(next<=0){obs.push({x:W+10,w:20+Math.random()*18,h:26+Math.random()*30});next=speed*42+120+Math.random()*250}
+  obs.forEach(o=>o.x-=speed);
+  obs=obs.filter(o=>o.x+o.w>-10);
+  for(const o of obs){
+    if(p.x+p.w-5>o.x+3&&p.x+5<o.x+o.w-3&&p.y+p.h-4>G-o.h){
+      state='over';
+      if(score>best){best=score;try{localStorage.setItem('cr_best',String(Math.floor(best)))}catch(e){}}
+    }
+  }
+}
+function txt(s,y,size,col){x.fillStyle=col;x.font=size+'px Consolas,monospace';x.textAlign='center';x.fillText(s,W/2,y)}
+function draw(){
+  x.clearRect(0,0,W,H);
+  x.fillStyle='#c0caf5';
+  for(let i=0;i<30;i++){x.globalAlpha=.25+.25*Math.sin(t/30+i);x.fillRect((i*97+(-t*0.3))%W+ (i*97+(-t*0.3)<0?W:0),(i*53)%150,2,2)}
+  x.globalAlpha=1;
+  x.strokeStyle='#22d3ee';x.lineWidth=2;x.beginPath();x.moveTo(0,G+1);x.lineTo(W,G+1);x.stroke();
+  x.shadowColor='#22d3ee';x.shadowBlur=14;x.fillStyle='#22d3ee';x.fillRect(p.x,p.y,p.w,p.h);
+  x.shadowBlur=0;x.fillStyle='#0b1020';x.fillRect(p.x+21,p.y+9,7,7);
+  x.shadowColor='#f7768e';x.shadowBlur=12;x.fillStyle='#f7768e';
+  obs.forEach(o=>{x.fillRect(o.x,G-o.h,o.w,o.h);x.fillRect(o.x-5,G-o.h+8,5,3);x.fillRect(o.x+o.w,G-o.h+8,5,3)});
+  x.shadowBlur=0;
+  x.textAlign='left';x.fillStyle='#7aa2f7';x.font='16px Consolas,monospace';
+  x.fillText('SCORE '+String(Math.floor(score)).padStart(5,'0'),20,28);
+  x.textAlign='right';x.fillText('BEST '+String(Math.floor(best)).padStart(5,'0'),W-20,28);
+  if(state==='ready'){txt('TEKAN SPASI / TAP UNTUK MULAI',110,20,'#9ece6a')}
+  if(state==='over'){txt('GAME OVER',100,32,'#f7768e');txt('TAP / SPASI UNTUK ULANG',135,16,'#c0caf5')}
+}
+(function loop(){update();draw();requestAnimationFrame(loop)})();
+</script>
+</body>
+</html>
