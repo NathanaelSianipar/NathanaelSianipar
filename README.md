@@ -135,7 +135,7 @@ const nathan = {
 
   <br/><br/>
 
-    <img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/quote.svg" width="100%" alt="Quote" />
+    <p align="center"> <img src="https://media1.tenor.com/m/m3r_8NhxM9MAAAAd/cat-clapping-ai-cat-clapping.gif" width="200" alt="Cat clapping" />
 
     <br/>
   <img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/thanks.svg" width="560" alt="Terima kasih sudah mampir" />
