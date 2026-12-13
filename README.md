@@ -146,4 +146,4 @@ const nathan = {
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d59a1,45:24283b,100:0b1020&height=120&section=footer" width="100%" alt="Footer" /> 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d59a1,45:24283b,100:0b1020&height=120&section=footer" width="100%" alt="Footer" />
