@@ -128,12 +128,12 @@ const nathan = {
 <img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/connect.svg" width="100%" alt="Connect" />
 
 <a href="https://github.com/NathanaelSianipar"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/card-github.svg" width="320" alt="GitHub" /></a>
-<a href="mailto:natanaelseptians@gmail.com"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/card-email.svg" width="320" alt="Email" /></a>
+<a href="https://portofolio-nathan-sianipar.vercel.app/"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/card-portfolio.svg" width="320" alt="Portofolio" /></a>
 <br/>
 <a href="https://www.linkedin.com/in/nathanael-sianipar-345759342/"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/card-linkedin.svg" width="320" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/natanael_septiaan/"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/card-instagram.svg" width="320" alt="Instagram" /></a>
+<a href="mailto:natanaelseptians@gmail.com"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/card-email.svg" width="320" alt="Email" /></a>
 <br/>
-<a href="https://portofolio-nathan-sianipar.vercel.app/"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/card-portfolio.svg" width="320" alt="Portofolio" /></a>
+<a href="https://www.instagram.com/natanael_septiaan/"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/card-instagram.svg" width="320" alt="Instagram" /></a>
 <a href="https://www.tiktok.com/@natanaelseptian"><img src="https://raw.githubusercontent.com/NathanaelSianipar/NathanaelSianipar/main/assets/card-tiktok.svg" width="320" alt="TikTok" /></a>
 
 <br/><br/>
